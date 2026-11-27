@@ -1,4 +1,4 @@
-# Hi, I'm Kusuma Badiger 👋
+# Hi, I'm Kusuma Badiger ...
 
 <h1 align="center">Kusuma Badiger</h1>
 
