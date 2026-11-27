@@ -2,167 +2,331 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=900&color=FF5A4E&center=true&vCenter=true&width=750&lines=AI+%26+Machine+Learning+Engineering+Student;Building+Intelligent+Solutions;Exploring+AI%2C+ML%2C+Deep+Learning+%26+NLP;Turning+Ideas+into+Real-World+Projects" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=800&color=FF5A4E&center=true&vCenter=true&width=750&lines=AI+%26+Machine+Learning+Engineering+Student;Building+Intelligent+Solutions;Exploring+AI%2C+ML+%26+Generative+AI;Turning+Ideas+Into+Innovation" alt="Animated introduction"/>
 
 <br/>
 
-**AI & Machine Learning Engineering Student**
+**AI & MACHINE LEARNING ENGINEERING STUDENT**
 
 BNM Institute of Technology · Bengaluru, India
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-141B2D?style=for-the-badge&logo=linkedin&logoColor=FF5A4E)](https://www.linkedin.com/in/kusuma-badiger)
-[![GitHub](https://img.shields.io/badge/GITHUB-Explore-141B2D?style=for-the-badge&logo=github&logoColor=F4F1EA)](https://github.com/kusumabadiger)
-[![Profile Views](https://komarev.com/ghpvc/?username=kusumabadiger&label=PROFILE+VIEWS&color=FF5A4E&style=for-the-badge)](https://github.com/kusumabadiger)
+<a href="https://www.linkedin.com/in/kusuma-badiger">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-FF5A4E?style=for-the-badge&logo=linkedin&logoColor=141B2D"/>
+</a>
+<a href="https://github.com/kusumabadiger">
+<img src="https://img.shields.io/badge/GitHub-Explore-FF5A4E?style=for-the-badge&logo=github&logoColor=141B2D"/>
+</a>
+<a href="https://github.com/kusumabadiger?tab=repositories">
+<img src="https://img.shields.io/badge/My_Work-Repositories-F4F1EA?style=for-the-badge&logo=github&logoColor=141B2D"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:141B2D,50:28334D,100:FF5A4E&height=3&section=header" width="100%"/>
 
 </div>
 
 ---
 
-## 01 · About Me
+<div align="center">
 
-Hello! I'm Kusuma, an Artificial Intelligence and Machine Learning engineering student passionate about technology, problem-solving, and building intelligent applications.
+# 01 · ABOUT ME
 
-I enjoy exploring how artificial intelligence can address real-world challenges and transforming innovative ideas into practical solutions.
+### Curious mind. Creative builder. Future AI engineer.
 
-I believe in learning by building, experimenting with new technologies, and continuously improving my technical skills.
+</div>
 
-**Areas I'm interested in:**
+I am Kusuma, an Artificial Intelligence and Machine Learning engineering student passionate about exploring emerging technologies and developing solutions that make a difference.
 
-- Artificial Intelligence and Machine Learning
-- Deep Learning and Generative AI
-- Natural Language Processing
-- Computer Vision
-- Data Analytics
-- Intelligent Software Applications
+I enjoy experimenting with ideas, learning new tools, and building applications that combine intelligent systems with practical problem-solving.
 
-**My philosophy:** Learn continuously. Build creatively. Improve consistently.
+<table>
+<tr>
+<td width="50%" align="center">
+
+### ✦ MY INTERESTS
+
+Artificial Intelligence
+
+Machine Learning
+
+Deep Learning
+
+Generative AI
+
+Natural Language Processing
+
+Computer Vision
+
+</td>
+<td width="50%" align="center">
+
+### ✦ MY APPROACH
+
+Learn by building
+
+Experiment with ideas
+
+Solve real-world problems
+
+Explore emerging technologies
+
+Keep improving
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 02 · Technology Stack
+<div align="center">
+
+# 02 · MY TECH TOOLKIT
+
+*Technologies I use and continue to explore.*
+
+</div>
 
 ### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-141B2D?style=flat-square&logo=python&logoColor=FF5A4E)
-![C++](https://img.shields.io/badge/C++-141B2D?style=flat-square&logo=cplusplus&logoColor=FF5A4E)
-![Java](https://img.shields.io/badge/Java-141B2D?style=flat-square&logo=openjdk&logoColor=FF5A4E)
-![PHP](https://img.shields.io/badge/PHP-141B2D?style=flat-square&logo=php&logoColor=FF5A4E)
-![JavaScript](https://img.shields.io/badge/JavaScript-141B2D?style=flat-square&logo=javascript&logoColor=FF5A4E)
+<p>
+<img src="https://img.shields.io/badge/Python-141B2D?style=for-the-badge&logo=python&logoColor=FF5A4E"/>
+<img src="https://img.shields.io/badge/C++-141B2D?style=for-the-badge&logo=cplusplus&logoColor=FF5A4E"/>
+<img src="https://img.shields.io/badge/Java-141B2D?style=for-the-badge&logo=openjdk&logoColor=FF5A4E"/>
+<img src="https://img.shields.io/badge/PHP-141B2D?style=for-the-badge&logo=php&logoColor=FF5A4E"/>
+<img src="https://img.shields.io/badge/JavaScript-141B2D?style=for-the-badge&logo=javascript&logoColor=FF5A4E"/>
+</p>
 
 ### Web Development & Database
 
-![HTML5](https://img.shields.io/badge/HTML5-141B2D?style=flat-square&logo=html5&logoColor=FF5A4E)
-![CSS3](https://img.shields.io/badge/CSS3-141B2D?style=flat-square&logo=css3&logoColor=FF5A4E)
-![Laravel](https://img.shields.io/badge/Laravel-141B2D?style=flat-square&logo=laravel&logoColor=FF5A4E)
-![MySQL](https://img.shields.io/badge/MySQL-141B2D?style=flat-square&logo=mysql&logoColor=FF5A4E)
+<p>
+<img src="https://img.shields.io/badge/HTML5-141B2D?style=for-the-badge&logo=html5&logoColor=FF5A4E"/>
+<img src="https://img.shields.io/badge/CSS3-141B2D?style=for-the-badge&logo=css3&logoColor=FF5A4E"/>
+<img src="https://img.shields.io/badge/Laravel-141B2D?style=for-the-badge&logo=laravel&logoColor=FF5A4E"/>
+<img src="https://img.shields.io/badge/MySQL-141B2D?style=for-the-badge&logo=mysql&logoColor=FF5A4E"/>
+</p>
 
-### AI / ML & Tools
+### AI / ML & Development Tools
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-141B2D?style=flat-square&logo=scikitlearn&logoColor=FF5A4E)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-141B2D?style=flat-square&logo=pytorch&logoColor=FF5A4E)
-![Generative AI](https://img.shields.io/badge/Generative_AI-141B2D?style=flat-square&logo=openai&logoColor=FF5A4E)
-![Git](https://img.shields.io/badge/Git-141B2D?style=flat-square&logo=git&logoColor=FF5A4E)
-![GitHub](https://img.shields.io/badge/GitHub-141B2D?style=flat-square&logo=github&logoColor=FF5A4E)
-![VS Code](https://img.shields.io/badge/VS_Code-141B2D?style=flat-square&logo=visualstudiocode&logoColor=FF5A4E)
-![Jupyter](https://img.shields.io/badge/Jupyter-141B2D?style=flat-square&logo=jupyter&logoColor=FF5A4E)
+<p>
+<img src="https://img.shields.io/badge/Machine_Learning-141B2D?style=for-the-badge&logo=scikitlearn&logoColor=FF5A4E"/>
+<img src="https://img.shields.io/badge/Deep_Learning-141B2D?style=for-the-badge&logo=pytorch&logoColor=FF5A4E"/>
+<img src="https://img.shields.io/badge/Generative_AI-141B2D?style=for-the-badge&logo=openai&logoColor=FF5A4E"/>
+<img src="https://img.shields.io/badge/Git-141B2D?style=for-the-badge&logo=git&logoColor=FF5A4E"/>
+<img src="https://img.shields.io/badge/GitHub-141B2D?style=for-the-badge&logo=github&logoColor=FF5A4E"/>
+<img src="https://img.shields.io/badge/VS_Code-141B2D?style=for-the-badge&logo=visualstudiocode&logoColor=FF5A4E"/>
+<img src="https://img.shields.io/badge/Jupyter-141B2D?style=for-the-badge&logo=jupyter&logoColor=FF5A4E"/>
+</p>
 
 ---
 
-## 03 · Featured Projects
-
-I enjoy developing projects that combine creativity, technology, and practical problem-solving.
-
-| Project | Description |
-|:--|:--|
-| **LearnX** | AI-powered personalized learning platform that identifies skill gaps and recommends learning roadmaps and resources. |
-| **VidyaMitra** | Platform connecting government schools with verified volunteers and NGOs to support educational initiatives. |
-| **SmartAttendAI** | Intelligent attendance system using computer vision, face recognition, and liveness detection. |
-| **MindMesh** | AI-based context analyzer designed to organize and connect related information. |
-| **Bhasha Bridge** | Multilingual speech-to-speech concept focused on communication across Indian languages. |
-| **SmartMonsoonFarm** | Intelligent farming simulation exploring reinforcement learning for monsoon-aware agricultural decisions. |
-
 <div align="center">
 
-[![Explore Projects](https://img.shields.io/badge/EXPLORE_MY_PROJECTS-FF5A4E?style=for-the-badge&logo=github&logoColor=141B2D)](https://github.com/kusumabadiger?tab=repositories)
+# 03 · SELECTED WORKS
+
+*Ideas transformed into projects.*
 
 </div>
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## 04 · GitHub Space
+### ◈ LearnX
+
+An AI-powered personalized learning platform that identifies skill gaps and recommends learning roadmaps, resources and opportunities.
+
+**Focus:** AI · Personalized Learning
+
+<a href="https://github.com/kusumabadiger?tab=repositories">EXPLORE PROJECT ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ VidyaMitra
+
+A platform connecting government schools with verified volunteers and NGOs to support educational initiatives.
+
+**Focus:** Social Impact · Education
+
+<a href="https://github.com/kusumabadiger?tab=repositories">EXPLORE PROJECT ↗</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ SmartAttendAI
+
+An intelligent attendance system using computer vision, face recognition and liveness detection.
+
+**Focus:** Computer Vision · Automation
+
+<a href="https://github.com/kusumabadiger?tab=repositories">EXPLORE PROJECT ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ MindMesh
+
+An AI-based context analyzer designed to organize and connect related information.
+
+**Focus:** AI · Context Analysis
+
+<a href="https://github.com/kusumabadiger?tab=repositories">EXPLORE PROJECT ↗</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ Bhasha Bridge
+
+A multilingual speech-to-speech concept focused on communication across Indian languages.
+
+**Focus:** NLP · Speech Technology
+
+<a href="https://github.com/kusumabadiger?tab=repositories">EXPLORE PROJECT ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ SmartMonsoonFarm
+
+An intelligent farming simulation exploring reinforcement learning for monsoon-aware agricultural decisions.
+
+**Focus:** Reinforcement Learning · Agriculture
+
+<a href="https://github.com/kusumabadiger?tab=repositories">EXPLORE PROJECT ↗</a>
+
+</td>
+</tr>
+</table>
 
 <div align="center">
-
-### GitHub Overview
-
-<a href="https://github.com/kusumabadiger">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=kusumabadiger&show_icons=true&hide_border=true&bg_color=141B2D&title_color=FF5A4E&icon_color=FF5A4E&text_color=F4F1EA&rank_icon=github" alt="GitHub statistics" />
-</a>
-
-<a href="https://github.com/kusumabadiger">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kusumabadiger&layout=compact&hide_border=true&bg_color=141B2D&title_color=FF5A4E&text_color=F4F1EA" alt="Most used programming languages" />
-</a>
-
-### Contribution Streak
-
-<a href="https://github.com/kusumabadiger">
-<img src="https://streak-stats.demolab.com?user=kusumabadiger&hide_border=true&background=141B2D&ring=FF5A4E&fire=FF5A4E&currStreakLabel=F4F1EA&sideLabels=F4F1EA&currStreakNum=F4F1EA&sideNums=F4F1EA&dates=F4F1EA" alt="GitHub contribution streak" />
-</a>
-
-### Contribution Graph
-
-<a href="https://github.com/kusumabadiger">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kusumabadiger&bg_color=141B2D&color=F4F1EA&line=FF5A4E&point=F4F1EA&area=true&hide_border=true" alt="GitHub contribution activity" />
-</a>
-
-### Explore My GitHub
 
 <a href="https://github.com/kusumabadiger?tab=repositories">
-<img src="https://img.shields.io/badge/01-ALL_REPOSITORIES-141B2D?style=for-the-badge&logo=github&logoColor=FF5A4E" />
-</a>
-
-<a href="https://github.com/kusumabadiger?tab=projects">
-<img src="https://img.shields.io/badge/02-PROJECT_BOARDS-141B2D?style=for-the-badge&logo=github&logoColor=FF5A4E" />
-</a>
-
-<a href="https://github.com/kusumabadiger?tab=stars">
-<img src="https://img.shields.io/badge/03-STARRED_REPOSITORIES-141B2D?style=for-the-badge&logo=github&logoColor=FF5A4E" />
-</a>
-
-<a href="https://github.com/kusumabadiger?tab=overview">
-<img src="https://img.shields.io/badge/04-PROFILE_OVERVIEW-141B2D?style=for-the-badge&logo=github&logoColor=FF5A4E" />
+<img src="https://img.shields.io/badge/DISCOVER_ALL_REPOSITORIES-FF5A4E?style=for-the-badge&logo=github&logoColor=141B2D"/>
 </a>
 
 </div>
 
 ---
 
-## 05 · Currently Exploring
+<div align="center">
 
-- Strengthening programming and problem-solving skills.
-- Exploring machine learning and deep learning techniques.
-- Learning practical applications of Generative AI.
-- Developing intelligent applications through project-based learning.
-- Improving software development and collaboration workflows.
+# 04 · GITHUB SPACE
+
+*Every repository tells a story. Every contribution is progress.*
+
+<br/>
+
+### ◈ GitHub Statistics
+
+<a href="https://github.com/kusumabadiger">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kusumabadiger&show_icons=true&hide_border=true&bg_color=141B2D&title_color=FF5A4E&icon_color=FF5A4E&text_color=F4F1EA&rank_icon=github"/>
+</a>
+<a href="https://github.com/kusumabadiger">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kusumabadiger&layout=compact&hide_border=true&bg_color=141B2D&title_color=FF5A4E&text_color=F4F1EA"/>
+</a>
+
+<br/><br/>
+
+### ◈ Contribution Streak
+
+<a href="https://github.com/kusumabadiger">
+<img width="80%" src="https://streak-stats.demolab.com?user=kusumabadiger&hide_border=true&background=141B2D&ring=FF5A4E&fire=FF5A4E&currStreakLabel=F4F1EA&sideLabels=F4F1EA&currStreakNum=F4F1EA&sideNums=F4F1EA&dates=F4F1EA"/>
+</a>
+
+<br/><br/>
+
+### ◈ Contribution Activity
+
+<a href="https://github.com/kusumabadiger">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kusumabadiger&bg_color=141B2D&color=F4F1EA&line=FF5A4E&point=FF5A4E&area=true&hide_border=true"/>
+</a>
+
+<br/>
+
+### ◈ Navigate My GitHub
+
+<a href="https://github.com/kusumabadiger?tab=repositories">
+<img src="https://img.shields.io/badge/REPOSITORIES-141B2D?style=for-the-badge&logo=github&logoColor=FF5A4E"/>
+</a>
+<a href="https://github.com/kusumabadiger?tab=stars">
+<img src="https://img.shields.io/badge/STARRED-141B2D?style=for-the-badge&logo=github&logoColor=FF5A4E"/>
+</a>
+<a href="https://github.com/kusumabadiger?tab=projects">
+<img src="https://img.shields.io/badge/PROJECT_BOARDS-141B2D?style=for-the-badge&logo=github&logoColor=FF5A4E"/>
+</a>
+
+</div>
 
 ---
 
-## 06 · Let's Connect
+<div align="center">
+
+# 05 · WHAT'S NEXT?
+
+### Currently learning. Constantly experimenting.
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+**01**
+
+<br/>
+
+AI & ML
+
+</td>
+<td align="center" width="33%">
+
+**02**
+
+<br/>
+
+Generative AI
+
+</td>
+<td align="center" width="33%">
+
+**03**
+
+<br/>
+
+Problem Solving
+
+</td>
+</tr>
+</table>
+
+My goal is to keep strengthening my fundamentals, explore emerging technologies, and build impactful applications.
+
+</div>
+
+---
 
 <div align="center">
 
-I'm always interested in learning, exchanging ideas, and connecting with people who enjoy building technology.
+# 06 · LET'S CONNECT
 
-<br/>
+### Have an idea? Let's build something meaningful.
 
-[![LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-141B2D?style=for-the-badge&logo=linkedin&logoColor=FF5A4E)](https://www.linkedin.com/in/kusuma-badiger)
+<a href="https://www.linkedin.com/in/kusuma-badiger">
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-FF5A4E?style=for-the-badge&logo=linkedin&logoColor=141B2D"/>
+</a>
+<a href="https://github.com/kusumabadiger">
+<img src="https://img.shields.io/badge/FOLLOW_ON_GITHUB-F4F1EA?style=for-the-badge&logo=github&logoColor=141B2D"/>
+</a>
 
-[![GitHub](https://img.shields.io/badge/EXPLORE_MY_GITHUB-141B2D?style=for-the-badge&logo=github&logoColor=F4F1EA)](https://github.com/kusumabadiger)
+<br/><br/>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5A4E,50:28334D,100:141B2D&height=110&section=footer"/>
 
-*Curiosity sparks ideas. Consistency turns them into reality.*
+**Curiosity sparks ideas. Consistency turns them into reality.**
 
 </div>
