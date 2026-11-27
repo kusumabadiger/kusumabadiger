@@ -61,23 +61,7 @@ Natural Language Processing
 Computer Vision
 
 </td>
-<td width="50%" align="center">
 
-### ✦ MY APPROACH
-
-Learn by building
-
-Experiment with ideas
-
-Solve real-world problems
-
-Explore emerging technologies
-
-Keep improving
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -327,6 +311,6 @@ My goal is to keep strengthening my fundamentals, explore emerging technologies,
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5A4E,50:28334D,100:141B2D&height=110&section=footer"/>
 
-**Curiosity sparks ideas. Consistency turns them into reality.**
+
 
 </div>
